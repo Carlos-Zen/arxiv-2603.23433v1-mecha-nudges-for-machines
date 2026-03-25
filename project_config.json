@@ -16,6 +16,12 @@
       "title": "Code Review Agent Benchmark",
       "implemented_at": "2026-03-25T23:20:00",
       "implementation_path": "code_review_agent"
+    },
+    {
+      "arxiv_id": "2603.23433v1",
+      "title": "Mecha-nudges for Machines",
+      "implemented_at": "2026-03-26T00:40:00",
+      "implementation_path": "mecha_machines"
     }
   ],
   "search_keywords": [
@@ -39,7 +45,7 @@
   "last_implemented": {
     "arxiv_id": "2603.23433v1",
     "title": "Mecha-nudges for Machines",
-    "timestamp": "2026-03-26T00:20:31.207979",
+    "timestamp": "2026-03-26T00:40:19.968354",
     "directory": "mecha_machines"
   }
 }
