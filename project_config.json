@@ -1,0 +1,33 @@
+{
+  "project_name": "arxiv-agent-papers",
+  "description": "自动获取arXiv最新Agent相关论文并实现代码",
+  "version": "1.0.0",
+  "schedule": "*/20 * * * *",
+  "github_repo": "",
+  "implemented_papers": [
+    {
+      "arxiv_id": "2603.23483v1",
+      "title": "SpecEyes: Accelerating Agentic Multimodal LLMs via Speculative Perception and Planning",
+      "implemented_at": "2026-03-25T22:58:00",
+      "implementation_path": "spec_eyes_accelerating"
+    }
+  ],
+  "search_keywords": [
+    "agent",
+    "LLM agent",
+    "autonomous agent",
+    "multi-agent",
+    "AI agent",
+    "tool use",
+    "function calling",
+    "reasoning agent"
+  ],
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG",
+    "cs.MA",
+    "cs.SE"
+  ],
+  "last_run": "2026-03-25T22:58:00"
+}

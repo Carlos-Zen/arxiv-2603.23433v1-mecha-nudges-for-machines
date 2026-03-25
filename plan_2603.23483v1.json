@@ -1,0 +1,146 @@
+{
+  "paper_id": "2603.23483v1",
+  "paper_title": "SpecEyes: Accelerating Agentic Multimodal LLMs via Speculative Perception and Planning",
+  "main_contributions": [
+    "speceyes, an agentic-level speculative acceleration framework that breaks this sequential bottleneck",
+    "a cognitive gating mechanism based on answer separability, which quantifies the model's confidence for self-verification without requiring oracle labels"
+  ],
+  "key_algorithms": [
+    {
+      "name": "TaskPlanner",
+      "description": "Plans task execution with step-by-step reasoning",
+      "inputs": [
+        "goal",
+        "available_tools",
+        "context"
+      ],
+      "outputs": [
+        "plan",
+        "expected_outcome"
+      ],
+      "complexity": "O(d*b) where d=depth, b=branching factor"
+    },
+    {
+      "name": "ToolSelector",
+      "description": "Selects appropriate tools for given tasks",
+      "inputs": [
+        "task",
+        "available_tools",
+        "tool_descriptions"
+      ],
+      "outputs": [
+        "selected_tools",
+        "execution_order"
+      ],
+      "complexity": "O(n) where n=number of tools"
+    },
+    {
+      "name": "ChainOfThoughtReasoner",
+      "description": "Performs step-by-step reasoning for complex problems",
+      "inputs": [
+        "question",
+        "context",
+        "reasoning_steps"
+      ],
+      "outputs": [
+        "answer",
+        "reasoning_trace"
+      ],
+      "complexity": "O(k) where k=reasoning steps"
+    }
+  ],
+  "dependencies": [
+    "typing-extensions",
+    "anthropic",
+    "openai",
+    "aiohttp",
+    "asyncio"
+  ],
+  "file_structure": {
+    "speceyes__accelerating_agentic/__init__.py": "\"\"\"SpecEyes: Accelerating Agentic Multimodal LLMs via Speculative Perception and Planning\"\"\"\n\nfrom .agent import Agent\nfrom .utils import *\n\n__version__ = '0.1.0'",
+    "speceyes__accelerating_agentic/agent.py": "Main agent implementation",
+    "speceyes__accelerating_agentic/utils.py": "Utility functions",
+    "tests/test_agent.py": "Unit tests for agent",
+    "tests/test_integration.py": "Integration tests",
+    "requirements.txt": "Python dependencies",
+    "README.md": "Documentation (English)",
+    "README_CN.md": "Documentation (Chinese)",
+    "speceyes__accelerating_agentic/taskplanner.py": "Implementation of TaskPlanner",
+    "speceyes__accelerating_agentic/toolselector.py": "Implementation of ToolSelector",
+    "speceyes__accelerating_agentic/chainofthoughtreasoner.py": "Implementation of ChainOfThoughtReasoner"
+  },
+  "test_cases": [
+    {
+      "name": "test_basic_functionality",
+      "description": "Test basic agent functionality",
+      "input": {
+        "task": "simple task",
+        "context": {}
+      },
+      "expected": {
+        "success": true
+      }
+    },
+    {
+      "name": "test_error_handling",
+      "description": "Test error handling",
+      "input": {
+        "task": "invalid task",
+        "context": null
+      },
+      "expected": {
+        "error": "ValueError"
+      }
+    },
+    {
+      "name": "test_performance",
+      "description": "Test performance with large input",
+      "input": {
+        "task": "complex task",
+        "iterations": 100
+      },
+      "expected": {
+        "execution_time": "< 1s"
+      }
+    },
+    {
+      "name": "test_taskplanner",
+      "description": "Test TaskPlanner algorithm",
+      "input": {
+        "goal": "sample_goal",
+        "available_tools": "sample_available_tools",
+        "context": "sample_context"
+      },
+      "expected": {
+        "plan": "expected_plan",
+        "expected_outcome": "expected_expected_outcome"
+      }
+    },
+    {
+      "name": "test_toolselector",
+      "description": "Test ToolSelector algorithm",
+      "input": {
+        "task": "sample_task",
+        "available_tools": "sample_available_tools",
+        "tool_descriptions": "sample_tool_descriptions"
+      },
+      "expected": {
+        "selected_tools": "expected_selected_tools",
+        "execution_order": "expected_execution_order"
+      }
+    },
+    {
+      "name": "test_chainofthoughtreasoner",
+      "description": "Test ChainOfThoughtReasoner algorithm",
+      "input": {
+        "question": "sample_question",
+        "context": "sample_context",
+        "reasoning_steps": "sample_reasoning_steps"
+      },
+      "expected": {
+        "answer": "expected_answer",
+        "reasoning_trace": "expected_reasoning_trace"
+      }
+    }
+  ]
+}

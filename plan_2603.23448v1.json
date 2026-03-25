@@ -1,0 +1,86 @@
+{
+  "paper_id": "2603.23448v1",
+  "paper_title": "Code Review Agent Benchmark",
+  "main_contributions": [
+    "Novel agent-based approach"
+  ],
+  "key_algorithms": [
+    {
+      "name": "BaseAgent",
+      "description": "Base agent with perception, reasoning, and action capabilities",
+      "inputs": [
+        "observation",
+        "goal",
+        "memory"
+      ],
+      "outputs": [
+        "action",
+        "updated_memory"
+      ],
+      "complexity": "O(1) per step"
+    }
+  ],
+  "dependencies": [
+    "pydantic",
+    "typing-extensions"
+  ],
+  "file_structure": {
+    "code_review_agent_benchmark/__init__.py": "\"\"\"Code Review Agent Benchmark\"\"\"\n\nfrom .agent import Agent\nfrom .utils import *\n\n__version__ = '0.1.0'",
+    "code_review_agent_benchmark/agent.py": "Main agent implementation",
+    "code_review_agent_benchmark/utils.py": "Utility functions",
+    "tests/test_agent.py": "Unit tests for agent",
+    "tests/test_integration.py": "Integration tests",
+    "requirements.txt": "Python dependencies",
+    "README.md": "Documentation (English)",
+    "README_CN.md": "Documentation (Chinese)",
+    "code_review_agent_benchmark/baseagent.py": "Implementation of BaseAgent"
+  },
+  "test_cases": [
+    {
+      "name": "test_basic_functionality",
+      "description": "Test basic agent functionality",
+      "input": {
+        "task": "simple task",
+        "context": {}
+      },
+      "expected": {
+        "success": true
+      }
+    },
+    {
+      "name": "test_error_handling",
+      "description": "Test error handling",
+      "input": {
+        "task": "invalid task",
+        "context": null
+      },
+      "expected": {
+        "error": "ValueError"
+      }
+    },
+    {
+      "name": "test_performance",
+      "description": "Test performance with large input",
+      "input": {
+        "task": "complex task",
+        "iterations": 100
+      },
+      "expected": {
+        "execution_time": "< 1s"
+      }
+    },
+    {
+      "name": "test_baseagent",
+      "description": "Test BaseAgent algorithm",
+      "input": {
+        "observation": "sample_observation",
+        "goal": "sample_goal",
+        "memory": "sample_memory"
+      },
+      "expected": {
+        "action": "expected_action",
+        "updated_memory": "expected_updated_memory"
+      }
+    }
+  ]
+}
