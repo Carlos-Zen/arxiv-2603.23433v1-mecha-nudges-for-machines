@@ -3,7 +3,7 @@
 论文实现: **Mecha-nudges for Machines**
 
 - **arXiv ID**: 2603.23433v1
-- **生成日期**: 2026-03-25
+- **生成日期**: 2026-03-26
 
 [English Documentation](README.md)
 

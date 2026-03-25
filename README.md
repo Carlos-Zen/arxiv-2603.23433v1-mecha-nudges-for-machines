@@ -3,7 +3,7 @@
 Implementation of: **Mecha-nudges for Machines**
 
 - **arXiv ID**: 2603.23433v1
-- **Generated**: 2026-03-25
+- **Generated**: 2026-03-26
 
 [中文文档](README_CN.md)
 
