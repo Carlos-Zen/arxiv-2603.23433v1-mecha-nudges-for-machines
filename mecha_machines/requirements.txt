@@ -1,0 +1,14 @@
+# Auto-generated requirements
+# Paper: 2603.23433v1
+
+typing-extensions
+
+# Testing
+pytest>=7.0
+pytest-asyncio>=0.21
+pytest-cov>=4.0
+
+# Development
+black>=23.0
+flake8>=6.0
+mypy>=1.0
