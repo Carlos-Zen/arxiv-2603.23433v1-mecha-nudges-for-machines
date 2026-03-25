@@ -1,19 +1,19 @@
-# Code Review Agent
+# Mecha Machines
 
-论文实现: **Code Review Agent Benchmark**
+论文实现: **Mecha-nudges for Machines**
 
-- **arXiv ID**: 2603.23448v1
+- **arXiv ID**: 2603.23433v1
 - **生成日期**: 2026-03-25
 
 [English Documentation](README.md)
 
 ## 概述
 
-这是论文 "Code Review Agent Benchmark" 的实现，专注于基于Agent的AI系统。
+这是论文 "Mecha-nudges for Machines" 的实现，专注于基于Agent的AI系统。
 
 ### 主要贡献
 
-1. Novel agent-based approach
+1. mecha-nudges: changes to how choices are presented that systematically influence ai agents without degrading the decision environment for humans
 
 
 ## 安装
@@ -21,7 +21,7 @@
 ```bash
 # 克隆仓库
 git clone <repository-url>
-cd code_review_agent
+cd mecha_machines
 
 # 安装依赖
 pip install -r requirements.txt
@@ -32,7 +32,7 @@ pip install -r requirements.txt
 ### 基本用法
 
 ```python
-from code_review_agent import Agent
+from mecha_machines import Agent
 
 # 创建Agent
 agent = Agent()
@@ -72,7 +72,7 @@ Base agent with perception, reasoning, and action capabilities
 **复杂度**: O(1) per step
 
 ```python
-from code_review_agent import BaseAgent
+from mecha_machines import BaseAgent
 
 algo = BaseAgent()
 result = algo.run(
@@ -89,7 +89,7 @@ result = algo.run(
 pytest
 
 # 运行覆盖率测试
-pytest --cov=code_review_agent
+pytest --cov=mecha_machines
 
 # 运行特定测试
 pytest tests/test_agent.py::TestAgent::test_agent_initialization
@@ -98,7 +98,7 @@ pytest tests/test_agent.py::TestAgent::test_agent_initialization
 ## 项目结构
 
 ```
-code_review_agent/
+mecha_machines/
 ├── __init__.py
 ├── agent.py          # 主Agent实现
 ├── utils.py          # 工具函数
@@ -113,7 +113,6 @@ code_review_agent/
 
 ## 依赖项
 
-- pydantic
 - typing-extensions
 
 
@@ -126,9 +125,9 @@ MIT许可证 - 详见LICENSE文件。
 如果使用本实现，请引用原始论文：
 
 ```bibtex
-@article{2603.23448v1,
-  title = {Code Review Agent Benchmark},
-  journal = {arXiv preprint arXiv:2603.23448v1},
+@article{2603.23433v1,
+  title = {Mecha-nudges for Machines},
+  journal = {arXiv preprint arXiv:2603.23433v1},
   year = {2025}
 }
 ```

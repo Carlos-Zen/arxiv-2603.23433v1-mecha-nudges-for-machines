@@ -1,19 +1,19 @@
-# Code Review Agent
+# Mecha Machines
 
-Implementation of: **Code Review Agent Benchmark**
+Implementation of: **Mecha-nudges for Machines**
 
-- **arXiv ID**: 2603.23448v1
+- **arXiv ID**: 2603.23433v1
 - **Generated**: 2026-03-25
 
 [中文文档](README_CN.md)
 
 ## Overview
 
-This is an implementation of the paper "Code Review Agent Benchmark", focusing on agent-based AI systems.
+This is an implementation of the paper "Mecha-nudges for Machines", focusing on agent-based AI systems.
 
 ### Main Contributions
 
-1. Novel agent-based approach
+1. mecha-nudges: changes to how choices are presented that systematically influence ai agents without degrading the decision environment for humans
 
 
 ## Installation
@@ -21,7 +21,7 @@ This is an implementation of the paper "Code Review Agent Benchmark", focusing o
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd code_review_agent
+cd mecha_machines
 
 # Install dependencies
 pip install -r requirements.txt
@@ -32,7 +32,7 @@ pip install -r requirements.txt
 ### Basic Usage
 
 ```python
-from code_review_agent import Agent
+from mecha_machines import Agent
 
 # Create agent
 agent = Agent()
@@ -72,7 +72,7 @@ Base agent with perception, reasoning, and action capabilities
 **Complexity**: O(1) per step
 
 ```python
-from code_review_agent import BaseAgent
+from mecha_machines import BaseAgent
 
 algo = BaseAgent()
 result = algo.run(
@@ -89,7 +89,7 @@ result = algo.run(
 pytest
 
 # Run with coverage
-pytest --cov=code_review_agent
+pytest --cov=mecha_machines
 
 # Run specific test
 pytest tests/test_agent.py::TestAgent::test_agent_initialization
@@ -98,7 +98,7 @@ pytest tests/test_agent.py::TestAgent::test_agent_initialization
 ## Project Structure
 
 ```
-code_review_agent/
+mecha_machines/
 ├── __init__.py
 ├── agent.py          # Main agent implementation
 ├── utils.py          # Utility functions
@@ -113,7 +113,6 @@ code_review_agent/
 
 ## Dependencies
 
-- pydantic
 - typing-extensions
 
 
@@ -126,9 +125,9 @@ MIT License - See LICENSE file for details.
 If you use this implementation, please cite the original paper:
 
 ```bibtex
-@article{2603.23448v1,
-  title = {Code Review Agent Benchmark},
-  journal = {arXiv preprint arXiv:2603.23448v1},
+@article{2603.23433v1,
+  title = {Mecha-nudges for Machines},
+  journal = {arXiv preprint arXiv:2603.23433v1},
   year = {2025}
 }
 ```

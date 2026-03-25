@@ -38,7 +38,7 @@ class TestAgent:
     
     def test_agent_with_config(self):
         """Test agent with configuration"""
-        config = {{"key": "value"}}
+        config = {"key": "value"}
         agent = Agent(config=config)
         assert agent.config == config
     

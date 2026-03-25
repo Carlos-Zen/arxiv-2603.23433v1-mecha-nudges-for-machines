@@ -1,7 +1,6 @@
 # Auto-generated requirements
-# Paper: 2603.23448v1
+# Paper: 2603.23433v1
 
-pydantic
 typing-extensions
 
 # Testing

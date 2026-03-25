@@ -10,6 +10,12 @@
       "title": "SpecEyes: Accelerating Agentic Multimodal LLMs via Speculative Perception and Planning",
       "implemented_at": "2026-03-25T22:58:00",
       "implementation_path": "spec_eyes_accelerating"
+    },
+    {
+      "arxiv_id": "2603.23448v1",
+      "title": "Code Review Agent Benchmark",
+      "implemented_at": "2026-03-25T23:20:00",
+      "implementation_path": "code_review_agent"
     }
   ],
   "search_keywords": [
@@ -29,5 +35,11 @@
     "cs.MA",
     "cs.SE"
   ],
-  "last_run": "2026-03-25T22:58:00"
+  "last_run": "2026-03-25T23:20:00",
+  "last_implemented": {
+    "arxiv_id": "2603.23448v1",
+    "title": "Code Review Agent Benchmark",
+    "timestamp": "2026-03-25T23:20:25.294764",
+    "directory": "code_review_agent"
+  }
 }

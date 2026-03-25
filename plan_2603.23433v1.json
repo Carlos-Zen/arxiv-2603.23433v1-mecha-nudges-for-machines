@@ -1,0 +1,85 @@
+{
+  "paper_id": "2603.23433v1",
+  "paper_title": "Mecha-nudges for Machines",
+  "main_contributions": [
+    "mecha-nudges: changes to how choices are presented that systematically influence ai agents without degrading the decision environment for humans"
+  ],
+  "key_algorithms": [
+    {
+      "name": "BaseAgent",
+      "description": "Base agent with perception, reasoning, and action capabilities",
+      "inputs": [
+        "observation",
+        "goal",
+        "memory"
+      ],
+      "outputs": [
+        "action",
+        "updated_memory"
+      ],
+      "complexity": "O(1) per step"
+    }
+  ],
+  "dependencies": [
+    "typing-extensions"
+  ],
+  "file_structure": {
+    "mecha_nudges_for_machines/__init__.py": "\"\"\"Mecha-nudges for Machines\"\"\"\n\nfrom .agent import Agent\nfrom .utils import *\n\n__version__ = '0.1.0'",
+    "mecha_nudges_for_machines/agent.py": "Main agent implementation",
+    "mecha_nudges_for_machines/utils.py": "Utility functions",
+    "tests/test_agent.py": "Unit tests for agent",
+    "tests/test_integration.py": "Integration tests",
+    "requirements.txt": "Python dependencies",
+    "README.md": "Documentation (English)",
+    "README_CN.md": "Documentation (Chinese)",
+    "mecha_nudges_for_machines/baseagent.py": "Implementation of BaseAgent"
+  },
+  "test_cases": [
+    {
+      "name": "test_basic_functionality",
+      "description": "Test basic agent functionality",
+      "input": {
+        "task": "simple task",
+        "context": {}
+      },
+      "expected": {
+        "success": true
+      }
+    },
+    {
+      "name": "test_error_handling",
+      "description": "Test error handling",
+      "input": {
+        "task": "invalid task",
+        "context": null
+      },
+      "expected": {
+        "error": "ValueError"
+      }
+    },
+    {
+      "name": "test_performance",
+      "description": "Test performance with large input",
+      "input": {
+        "task": "complex task",
+        "iterations": 100
+      },
+      "expected": {
+        "execution_time": "< 1s"
+      }
+    },
+    {
+      "name": "test_baseagent",
+      "description": "Test BaseAgent algorithm",
+      "input": {
+        "observation": "sample_observation",
+        "goal": "sample_goal",
+        "memory": "sample_memory"
+      },
+      "expected": {
+        "action": "expected_action",
+        "updated_memory": "expected_updated_memory"
+      }
+    }
+  ]
+}
